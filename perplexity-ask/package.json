@@ -1,30 +1,34 @@
 {
-  "name": "server-perplexity-ask",
-  "version": "0.1.0",
-  "description": "MCP server for Perplexity API integration",
+  "name": "@perplexity-ai/mcp-server",
+  "version": "0.2.0",
+  "description": "Official MCP server for Perplexity API Platform",
   "keywords": [
     "ai",
     "perplexity",
     "mcp",
     "modelcontextprotocol"
   ],
-  "homepage": "https://modelcontextprotocol.io",
+  "homepage": "https://docs.perplexity.ai/guides/mcp-server",
   "bugs": {
-    "url": "https://github.com/modelcontextprotocol/servers/issues"
+    "url": "https://github.com/perplexityai/modelcontextprotocol/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/modelcontextprotocol/servers.git"
+    "url": "git+https://github.com/perplexityai/modelcontextprotocol.git"
   },
   "license": "MIT",
-  "author": "Model Context Protocol (https://modelcontextprotocol.io)",
+  "author": "Perplexity <>",
+  "publishConfig": {
+    "access": "public"
+  },
   "type": "module",
   "main": "dist/index.js",
   "bin": {
-    "mcp-server-perplexity-ask": "dist/index.js"
+    "perplexity-mcp": "dist/index.js"
   },
   "files": [
-    "dist"
+    "dist",
+    "README.md"
   ],
   "scripts": {
     "build": "tsc && shx chmod +x dist/*.js",
